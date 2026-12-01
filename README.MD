@@ -6,7 +6,7 @@ Website sederhana toko bunga **Fleur & Co** — project Pemrograman Web dan UI/U
 - **Kelas:** XI RPL
 - **Judul website:** Fleur & Co — Some Feelings Need No Words. Let Flowers Speak.
 - **Link Figma:** https://www.figma.com/design/Wp8NMLFyIOmNw14ikqu2sk/Untitled?node-id=0-1&t=EbyzDhrl3O4Y9nD7-1
-- **Link GitHub Pages:** (tempel link GitHub Pages)
+- **Link GitHub Pages:** https://niessa-web.github.io/fleurandco/
 
 ## Halaman
 | File | Isi |
